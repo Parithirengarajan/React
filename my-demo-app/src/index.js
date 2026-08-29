@@ -1,7 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import FormikYup from './forms/formikYup';
 // import LoginForm from './forms/form';
-import FormikForm from './forms/formik';
+// import FormikForm from './forms/formik';
 // import './index.css';
 // import App from './App';
 // import reportWebVitals from './reportWebVitals';
@@ -9,7 +10,7 @@ import FormikForm from './forms/formik';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-   <FormikForm/>
+   < FormikYup/>
   </React.StrictMode>
 );
 

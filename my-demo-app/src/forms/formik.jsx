@@ -12,6 +12,7 @@ return(
     Name:"",
     DOB:"",
     SKILLS:"",
+    EXPERIENCE:"",
    }
 }
    onSubmit={(values)=>{
@@ -35,6 +36,14 @@ return(
         <label>SKILLS</label>
      <FastField type="text" name="SKILLS"/>
      </div>
+     <div>
+        <label>EXPERIENCE</label>
+     <FastField type="text" name="EXPERIENCE"/>
+     </div>
+
+
+
+
      <button type="submit">Submit</button>
     </Form>
 
